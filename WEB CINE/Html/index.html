@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1,0" />
+  <title>PopCine — Donde el cine te encuentra</title>
+  <link rel="stylesheet" href="../css/style.css?v=5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!--HEADER CUERPO DEL CODIGO --> 
+
+<header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-pop">POP</span><span class="logo-cine">CINE</span>
+        <span class="logo-dot">●</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#cartelera">Cartelera</a>
+        <a href="#proximamente">Próximamente</a>
+        <a href="#salas">Salas</a>
+        <a href="#experiencias">Experiencias</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-search" aria-label="Buscar">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="#entradas" class="btn-primary">Comprar Entradas</a>
+        <button class="burger" id="burger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#cartelera">Cartelera</a>
+      <a href="#proximamente">Próximamente</a>
+      <a href="#salas">Salas</a>
+      <a href="#experiencias">Experiencias</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#entradas" class="btn-primary-mobile">Comprar Entradas</a>
+    </div>
+  </header>
+
+  
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-film-strip"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Ahora en cartelera</span>
+      <h1 class="hero-title">El cine que<br /><em>te atrapa</em></h1>
+      <p class="hero-sub">Experiencias cinematográficas únicas en Sala IMAX, Dolby Atmos y 4DX. PopCine, donde cada función es un acontecimiento.</p>
+      <p class="hero-note">Página actualizada: recarga la vista previa para ver los cambios.</p>
+      <div class="hero-ctas">
+        <a href="#cartelera" class="btn-primary btn-lg">Ver cartelera</a>
+        <a href="#salas" class="btn-ghost btn-lg">Nuestras salas</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n">8</span><span class="stat-l">Salas</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">4DX</span><span class="stat-l">Tecnología</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">IMAX</span><span class="stat-l">Pantalla gigante</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  
+  <div class="ticker">
+    <div class="ticker-inner">
+      <span>Ahora en cartelera</span><span class="ticker-dot">◆</span>
+      <span>IMAX disponible</span><span class="ticker-dot">◆</span>
+      <span>Sala VIP abierta</span><span class="ticker-dot">◆</span>
+      <span>Dolby Atmos</span><span class="ticker-dot">◆</span>
+      <span>Maratón de cine clásico — Viernes</span><span class="ticker-dot">◆</span>
+      <span>Funciones especiales los miércoles</span><span class="ticker-dot">◆</span>
+      <span>Ahora en cartelera</span><span class="ticker-dot">◆</span>
+      <span>IMAX disponible</span><span class="ticker-dot">◆</span>
+      <span>Sala VIP abierta</span><span class="ticker-dot">◆</span>
+      <span>Dolby Atmos</span><span class="ticker-dot">◆</span>
+      <span>Maratón de cine clásico — Viernes</span><span class="ticker-dot">◆</span>
+      <span>Funciones especiales los miércoles</span><span class="ticker-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- CARRUSEL DE IMAGENES -->
+  <section class="cartelera" id="cartelera">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Cartelera</div>
+        <h2 class="section-title">En pantalla <em>esta semana</em></h2>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevBtn" aria-label="Anterior">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button class="carousel-btn" id="nextBtn" aria-label="Siguiente">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="carousel-wrapper">
+      <div class="carousel-track" id="carouselTrack">
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <img src="https://www.findelahistoria.com/web/wp-content/uploads/2023/07/Oppenheimer-002-764x1080.jpg" alt="Oppenheimer" loading="lazy">
+            <div class="movie-badge">IMAX</div>
+            <div class="movie-rating-badge">+16</div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-meta"><span class="movie-genre">BELICO</span><span class="movie-duration">⏱ 2h 55m</span></div>
+            <h3 class="movie-title">OPPENHEIMER</h3>
+            <p class="movie-description">Oppenheimer es un drama biográfico épico dirigido por Christopher Nolan que narra la vida del físico J. Robert Oppenheimer, interpretado por Cillian Murphy, y su papel central en el desarrollo de la bomba atómica durante la Segunda Guerra Mundial</p>
+            <div class="movie-stars">★★★★☆</div>
+            <div class="movie-horarios">
+              <span class="horario active">13:30</span>
+              <span class="horario">17:00</span>
+              <span class="horario">19:15</span>
+              <span class="horario">23:45</span>
+            </div>
+            <button class="btn-comprar">Comprar entrada</button>
+          </div>
+        </div>
+
+        <div class="movie-card featured">
+          <div class="movie-poster">
+            <img src="https://www.findelahistoria.com/web/wp-content/uploads/2023/07/Childs-Play-008.jpg" alt="CHUCKI" loading="lazy">
+            <div class="movie-badge badge-gold">4DX</div>
+            <div class="movie-rating-badge">+13</div>
+            <div class="movie-featured-tag">Más vendida</div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-meta"><span class="movie-genre">TERROR</span><span class="movie-duration">⏱ 1h 30m</span></div>
+            <h3 class="movie-title">CHUCKI</h3>
+            <p class="movie-description">Chucky es un asesino en serie llamado Charles Lee Ray que, tras ser tiroteado por la policía, transfiere su alma a un muñeco "Good Guys" mediante un hechizo vudú.</p>
+            <div class="movie-stars">★★★★★</div>
+            <div class="movie-horarios">
+              <span class="horario active">15:00</span>
+              <span class="horario">18:30</span>
+              <span class="horario">21:00</span>
+            </div>
+            <button class="btn-comprar btn-comprar-gold">Comprar entrada</button>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <img src="https://www.findelahistoria.com/web/wp-content/uploads/2023/07/Indiana-Jones-and-the-Dial-of-Destiny-003-764x1080.jpg" alt="INDIANA JONES" loading="lazy">
+            <div class="movie-badge badge-red">Estreno</div>
+            <div class="movie-rating-badge">+18</div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-meta"><span class="movie-genre">Drama</span><span class="movie-duration">⏱ 2h 34m</span></div>
+            <h3 class="movie-title">INDIANA JONES</h3>
+            <p class="movie-description">El arqueólogo Indiana Jones deberá emprender otra aventura contra el tiempo para intentar recuperar un dial legendario que puede cambiar el curso de la historia. Acompañado por su ahijada, Jones pronto se encuentra enfrentándose a Jürgen Voller, un ex nazi que trabaja para la NASA. </p>
+            <div class="movie-stars">★★★★☆</div>
+            <div class="movie-horarios">
+              <span class="horario active">13:00</span>
+              <span class="horario">16:30</span>
+              <span class="horario">19:45</span>
+              <span class="horario">23:00</span>
+            </div>
+            <button class="btn-comprar">Comprar entrada</button>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <img src="https://www.findelahistoria.com/web/wp-content/uploads/2023/07/Taxi-Driver-016-771x1080.jpg" alt="TAXI DRIVER" loading="lazy">
+            <div class="movie-badge">DOLBY</div>
+            <div class="movie-rating-badge">+16</div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-meta"><span class="movie-genre">Terror</span><span class="movie-duration">⏱ 1h 53m</span></div>
+            <h3 class="movie-title">TAXI DRIVER</h3>
+            <p class="movie-description">Travis Bickle, un veterano de Vietnam solitario e inestable que padece insomnio crónico, trabaja como taxista nocturno en la Nueva York de los años 70.</p>
+            <div class="movie-stars">★★★☆☆</div>
+            <div class="movie-horarios">
+              <span class="horario active">20:00</span>
+              <span class="horario">22:30</span>
+            </div>
+            <button class="btn-comprar">Comprar entrada</button>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <img src="https://www.findelahistoria.com/web/wp-content/uploads/2016/12/e_t_the_extra_terrestrial-poster.jpg" alt="E.T. el extraterrestre" loading="lazy">
+            <div class="movie-badge badge-silver">Clásico</div>
+            <div class="movie-rating-badge">ATP</div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-meta"><span class="movie-genre">Aventura</span><span class="movie-duration">⏱ 1h 55m</span></div>
+            <h3 class="movie-title">E.T. el extraterrestre</h3>
+            <p class="movie-description">E.T., el extraterrestre (1982), dirigida por Steven Spielberg, narra la historia de Elliott, un niño solitario que se hace amigo de un extraterrestre llamado E.T., quien queda abandonado en la Tierra cuando su nave regresa apresuradamente de una expedición botánica.</p>
+            <div class="movie-stars">★★★★★</div>
+            <div class="movie-horarios">
+              <span class="horario active">12:00</span>
+              <span class="horario">15:30</span>
+              <span class="horario">18:00</span>
+            </div>
+            <button class="btn-comprar">Comprar entrada</button>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <img src="https://static.cinepolis.com.ar/posters/1523/w500/lm-las-the-batman-vert-closeup-main-2764x4096-intljpg" alt="BATMAN" loading="lazy">
+            <div class="movie-badge badge-red">Estreno</div>
+            <div class="movie-rating-badge">+13</div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-meta"><span class="movie-genre">Acción</span><span class="movie-duration">⏱ 2h 32m</span></div>
+            <h3 class="movie-title">BATMAN</h3>
+            <p class="movie-description">Batman es la identidad secreta de Bruce Wayne, un huérfano cuyas padres fueron asesinados por un asaltante llamado Joe Chill. Este trauma lo llevó a jurar venganza y a someterse a un riguroso entrenamiento físico y mental para combatir la delincuencia en Gotham City sin poseer superpoderes, sino utilizando su intelecto, tecnología y habilidades de detective.</p>
+            <div class="movie-stars">★★★★☆</div>
+            <div class="movie-horarios">
+              <span class="horario active">14:00</span>
+              <span class="horario">17:30</span>
+              <span class="horario">21:00</span>
+            </div>
+            <button class="btn-comprar">Comprar entrada</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- PRÓXIMAMENTE -->
+  <section class="proximamente" id="proximamente">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Próximamente</div>
+        <h2 class="section-title">Lo que viene <em>al cine</em></h2>
+      </div>
+    </div>
+    <div class="upcoming-grid">
+      <div class="upcoming-card upcoming-large">
+        <div class="upcoming-bg" style="background:linear-gradient(135deg,#1a0533 0%,#6a0dad 60%,#ff6b35 100%)"></div>
+        <div class="upcoming-content">
+          <span class="upcoming-date">15 de Julio</span>
+          <h3>Requiem for a Star</h3>
+          <p>Una historia de obsesión, gloria y caída libre en la industria del espectáculo.</p>
+          <div class="upcoming-tags"><span>Drama</span><span>IMAX</span></div>
+          <button class="btn-ghost-sm">Recordarme</button>
+        </div>
+      </div>
+      <div class="upcoming-card">
+        <div class="upcoming-bg" style="background:linear-gradient(135deg,#0a2342 0%,#1565c0 60%,#00e5ff 100%)"></div>
+        <div class="upcoming-content">
+          <span class="upcoming-date">22 de Julio</span>
+          <h3>Ciudad Bajo Cero</h3>
+          <p>Un noir helado en las profundidades de una metrópolis congelada.</p>
+          <div class="upcoming-tags"><span>Noir</span><span>Thriller</span></div>
+          <button class="btn-ghost-sm">Recordarme</button>
+        </div>
+      </div>
+      <div class="upcoming-card">
+        <div class="upcoming-bg" style="background:linear-gradient(135deg,#1b0000 0%,#7f0000 60%,#ff1744 100%)"></div>
+        <div class="upcoming-content">
+          <span class="upcoming-date">1 de Agosto</span>
+          <h3>El Último Testigo</h3>
+          <p>Nadie sobrevive para contar la verdad... excepto uno.</p>
+          <div class="upcoming-tags"><span>Suspenso</span><span>4DX</span></div>
+          <button class="btn-ghost-sm">Recordarme</button>
+        </div>
+      </div>
+      <div class="upcoming-card">
+        <div class="upcoming-bg" style="background:linear-gradient(135deg,#0d1b2a 0%,#1b4332 60%,#52b788 100%)"></div>
+        <div class="upcoming-content">
+          <span class="upcoming-date">10 de Agosto</span>
+          <h3>Raíces del Silencio</h3>
+          <p>Un viaje íntimo a través de generaciones de secretos familiares.</p>
+          <div class="upcoming-tags"><span>Drama</span><span>Arte</span></div>
+          <button class="btn-ghost-sm">Recordarme</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SALAS -->
+  <section class="salas" id="salas">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Tecnología</div>
+        <h2 class="section-title">Nuestras <em>salas</em></h2>
+      </div>
+    </div>
+    <div class="salas-grid">
+      <div class="sala-card sala-imax">
+        <div class="sala-icon">🎥</div>
+        <h3>IMAX</h3>
+        <p>Pantalla de 26 metros con sonido de 12 canales. La experiencia más grande del cine.</p>
+        <ul class="sala-features">
+          <li>Pantalla curva 26m</li>
+          <li>Sonido 12 canales</li>
+          <li>450 butacas premium</li>
+          <li>Proyección 4K laser</li>
+        </ul>
+        <div class="sala-precio">Desde <strong>$8.500</strong></div>
+      </div>
+      <div class="sala-card sala-4dx">
+        <div class="sala-icon">⚡</div>
+        <h3>4DX</h3>
+        <p>Butacas en movimiento, viento, agua, aromas y efectos táctiles sincronizados.</p>
+        <ul class="sala-features">
+          <li>Butacas motorizadas</li>
+          <li>Efectos ambientales</li>
+          <li>120 asientos 4D</li>
+          <li>Sonido Dolby Atmos</li>
+        </ul>
+        <div class="sala-precio">Desde <strong>$7.200</strong></div>
+      </div>
+      <div class="sala-card sala-vip">
+        <div class="sala-icon">⭐</div>
+        <h3>Sala VIP</h3>
+        <p>Experiencia de lujo con butacas reclinables, servicio en sala y menú premium.</p>
+        <ul class="sala-features">
+          <li>Butacas reclinables</li>
+          <li>Servicio en sala</li>
+          <li>Menú gourmet</li>
+          <li>50 asientos exclusivos</li>
+        </ul>
+        <div class="sala-precio">Desde <strong>$11.800</strong></div>
+      </div>
+      <div class="sala-card sala-dolby">
+        <div class="sala-icon">🎵</div>
+        <h3>Dolby Atmos</h3>
+        <p>Audio tridimensional que coloca el sonido en el espacio con 64 altavoces.</p>
+        <ul class="sala-features">
+          <li>Sonido 3D espacial</li>
+          <li>64 altavoces</li>
+          <li>200 butacas comfort</li>
+          <li>Pantalla 4K HDR</li>
+        </ul>
+        <div class="sala-precio">Desde <strong>$17.800</strong></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="experiencias" id="experiencias">
+    <div class="exp-left">
+      <div class="section-label">Beneficios</div>
+      <h2 class="section-title">La experiencia <em>PopCine</em></h2>
+      <p class="exp-desc">Más que ver una película. Vivir el cine en cada detalle, desde el momento en que cruzas la puerta.</p>
+      <div class="exp-items">
+        <div class="exp-item">
+          <div class="exp-icon">🎟️</div>
+          <div>
+            <h4>PopPass</h4>
+            <p>Membresía mensual con entradas ilimitadas y descuentos exclusivos en snacks y bebidas.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-icon">🍿</div>
+          <div>
+            <h4>Snack Bar Premium</h4>
+            <p>Palomitas artesanales, nachos gourmet y coctelería cinematográfica.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-icon">🎬</div>
+          <div>
+            <h4>Funciones Especiales</h4>
+            <p>Maratones temáticos, ciclos de autor y estrenos exclusivos cada viernes a medianoche.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-icon">🏆</div>
+          <div>
+            <h4>Programa de Puntos</h4>
+            <p>Acumulá PopPoints con cada entrada y canjeá entradas gratis o upgrades a sala VIP.</p>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn-primary">Conocer PopPass</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-visual">
+        <div class="exp-big-number">
+          <span class="exp-big">+120.000</span>
+          <span class="exp-big-sub">socios PopPass</span>
+        </div>
+        <div class="exp-card-float card-1">
+          <div class="ecf-icon">🎬</div>
+          <div>
+            <strong>Función especial</strong>
+            <span>Viernes 23:59 — Cine de Autor</span>
+          </div>
+        </div>
+        <div class="exp-card-float card-2">
+          <div class="ecf-icon">⭐</div>
+          <div>
+            <strong>4.9 / 5</strong>
+            <span>Valoración de nuestros socios</span>
+          </div>
+        </div>
+        <div class="exp-film-reel">
+          <div class="reel-circle">
+            <div class="reel-hole"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="nosotros" id="nosotros">
+    <div class="nosotros-content">
+      <div class="section-label">Nuestra historia</div>
+      <h2 class="section-title">Desde 1998 <em>haciendo cine</em></h2>
+      <p>PopCine nació con una sola pantalla y un sueño: que cada función sea un evento que trascienda la pantalla. Hoy somos 8 salas, más de 120.000 socios y una comunidad que comparte la pasión por el séptimo arte.</p>
+      <p>Creemos que el cine es el arte más colectivo. Por eso cada decisión, desde el diseño de nuestras butacas hasta la curva de nuestro sonido, está pensada para que la experiencia sea compartida y memorable.</p>
+      <div class="nosotros-stats">
+        <div class="n-stat"><span>1998</span><small>Año de fundación</small></div>
+        <div class="n-stat"><span>8</span><small>Salas activas</small></div>
+        <div class="n-stat"><span>120K+</span><small>Socios PopPass</small></div>
+        <div class="n-stat"><span>4.9★</span><small>Calificación promedio</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA COMPRAR ENTRADAS -->
+  <section class="entradas" id="entradas">
+    <div class="entradas-inner">
+      <div class="section-label">Tickets</div>
+      <h2 class="section-title">Comprá tu <em>entrada</em></h2>
+      <div class="entradas-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Película</label>
+            <select id="selectPelicula">
+              <option value="">— Seleccioná una película —</option>
+              <option>Sombras del Pasado (IMAX)</option>
+              <option>Horizonte Cero (4DX)</option>
+              <option>La Última Llama</option>
+              <option>El Séptimo Eco (Dolby)</option>
+              <option>Masks of Fate</option>
+              <option>Nova Protocol</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Sala</label>
+            <select id="selectSala">
+              <option value="">— Seleccioná una sala —</option>
+              <option>IMAX — Sala 1</option>
+              <option>4DX — Sala 2</option>
+              <option>VIP — Sala 3</option>
+              <option>Dolby Atmos — Sala 4</option>
+              <option>Premium — Sala 5</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Fecha</label>
+            <input type="date" id="selectFecha" />
+          </div>
+          <div class="form-group">
+            <label>Horario</label>
+            <select id="selectHorario">
+              <option value="">— Seleccioná un horario —</option>
+              <option>12:00</option><option>14:30</option>
+              <option>17:00</option><option>20:15</option><option>22:45</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Cantidad de entradas</label>
+            <div class="qty-control">
+              <button class="qty-btn" id="qtyMinus">−</button>
+              <span class="qty-display" id="qtyDisplay">2</span>
+              <button class="qty-btn" id="qtyPlus">+</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Tipo de descuento de entrada</label>
+            <select id="tipoEntrada">
+              <option value="2800"> socio general— $2.800</option>
+              <option value="2000">Estudiante — $2.000</option>
+              <option value="1500">Jubilado — $3.500</option>
+              <option value="4200">VIP — $7.200</option>
+            </select>
+          </div>
+        </div>
+        <div class="seat-map">
+          <div class="seat-map-top">
+            <div><span class="seat available"></span> Disponible</div>
+            <div><span class="seat selected"></span> Seleccionado</div>
+            <div><span class="seat reserved"></span> Reservado</div>
+          </div>
+          <div class="screen-label">PANTALLA</div>
+          <div class="seats-grid">
+            <button type="button" class="seat available" data-seat="A1">A1</button>
+            <button type="button" class="seat available" data-seat="A2">A2</button>
+            <button type="button" class="seat available" data-seat="A3">A3</button>
+            <button type="button" class="seat reserved" data-seat="A4" disabled>A4</button>
+            <button type="button" class="seat available" data-seat="A5">A5</button>
+            <button type="button" class="seat available" data-seat="A6">A6</button>
+            <button type="button" class="seat reserved" data-seat="A7" disabled>A7</button>
+            <button type="button" class="seat available" data-seat="A8">A8</button>
+
+            <button type="button" class="seat available" data-seat="B1">B1</button>
+            <button type="button" class="seat available" data-seat="B2">B2</button>
+            <button type="button" class="seat reserved" data-seat="B3" disabled>B3</button>
+            <button type="button" class="seat available" data-seat="B4">B4</button>
+            <button type="button" class="seat available" data-seat="B5">B5</button>
+            <button type="button" class="seat reserved" data-seat="B6" disabled>B6</button>
+            <button type="button" class="seat available" data-seat="B7">B7</button>
+            <button type="button" class="seat available" data-seat="B8">B8</button>
+
+            <button type="button" class="seat available" data-seat="C1">C1</button>
+            <button type="button" class="seat available" data-seat="C2">C2</button>
+            <button type="button" class="seat available" data-seat="C3">C3</button>
+            <button type="button" class="seat available" data-seat="C4">C4</button>
+            <button type="button" class="seat reserved" data-seat="C5" disabled>C5</button>
+            <button type="button" class="seat available" data-seat="C6">C6</button>
+            <button type="button" class="seat available" data-seat="C7">C7</button>
+            <button type="button" class="seat available" data-seat="C8">C8</button>
+          </div>
+          <div class="seat-summary">Asientos elegidos: <strong id="selectedSeats">Ninguno</strong></div>
+        </div>
+        <div class="payment-methods">
+          <div class="section-label">Pago seguro</div>
+          <div class="payment-options">
+            <label><input type="radio" name="paymentMethod" value="Mercado Pago" checked /> Mercado Pago</label>
+            <label><input type="radio" name="paymentMethod" value="Tarjeta" /> Tarjeta</label>
+          </div>
+          <div class="card-details hidden" id="cardDetails">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Tipo de tarjeta</label>
+                <div class="payment-options card-type-options">
+                  <label><input type="radio" name="cardType" value="Crédito" /> Crédito</label>
+                  <label><input type="radio" name="cardType" value="Débito" /> Débito</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Número de tarjeta</label>
+                <input type="text" id="cardNumber" placeholder="XXXX XXXX XXXX XXXX" maxlength="19" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nombre</label>
+                <input type="text" id="cardName" placeholder="Nombre" />
+              </div>
+              <div class="form-group">
+                <label>Apellido</label>
+                <input type="text" id="cardLast" placeholder="Apellido" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Vencimiento</label>
+                <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5" />
+              </div>
+              <div class="form-group">
+                <label>CVV</label>
+                <input type="text" id="cardCvv" placeholder="123" maxlength="4" />
+              </div>
+            </div>
+          </div>
+          <p class="payment-note" id="paymentNote">Simulación de pago: Mercado Pago ficticio.</p>
+        </div>
+        <div class="form-total">
+          <span>Total estimado:</span>
+          <strong id="totalPrice">$5.600</strong>
+        </div>
+        <button class="btn-primary btn-full" id="btnComprar" disabled>Continuar con la compra</button>
+        <div class="form-warning" id="formWarning">Selecciona película, sala, fecha, horario y al menos un asiento para habilitar el pago.</div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <div class="newsletter-icon">📽️</div>
+      <h2>No te pierdas ningún estreno</h2>
+      <p>Suscribite y recibí la cartelera de la semana, estrenos anticipados y promociones exclusivas.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="tu@email.com" />
+        <button class="btn-primary">Suscribirme</button>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo footer-logo">
+          <span class="logo-pop">POP</span><span class="logo-cine">CINE</span><span class="logo-dot">●</span>
+        </div>
+        <p>El cine que te atrapa. Desde 1998 creando experiencias cinematográficas únicas en Argentina.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👤</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Cine</h4>
+          <a href="#cartelera">Cartelera</a>
+          <a href="#proximamente">Próximamente</a>
+          <a href="#salas">Nuestras salas</a>
+          <a href="#">Funciones especiales</a>
+          <a href="#">Cine de autor</a>
+        </div>
+        <div class="footer-col">
+          <h4>PopPass</h4>
+          <a href="#">Conocer PopPass</a>
+          <a href="#">Mis puntos</a>
+          <a href="#">Beneficios</a>
+          <a href="#">Corporativo</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="#">Ubicaciones</a>
+          <a href="#">Trabaja con nosotros</a>
+          <a href="#">Prensa</a>
+          <a href="#">Atención al cliente</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PopCine. Todos los derechos reservados.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Términos y condiciones</a>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-icon">🎬</div>
+      <h3>¡Pago seguro listo!</h3>
+      <p>Tu compra fue procesada y tu ticket electrónico está disponible.</p>
+      <div class="ticket-details">
+        <div class="ticket-line"><strong>Película:</strong> <span id="modalMovie">—</span></div>
+        <div class="ticket-line"><strong>Asientos:</strong> <span id="modalSeats">Ninguno</span></div>
+        <div class="ticket-line"><strong>Horario:</strong> <span id="modalHorario">—</span></div>
+        <div class="ticket-line"><strong>Pago:</strong> <span id="modalPayment">Mercado Pago</span></div>
+        <div class="ticket-line"><strong>Total:</strong> <span id="modalTotal">$0</span></div>
+      </div>
+      <button class="btn-ghost-sm" id="downloadTicketBtn">Descargar ticket electrónico</button>
+      <button class="btn-primary" id="modalClose">Entendido</button>
+    </div>
+  </div>
+
+  <script src="../js/script.js?v=5" defer></script>
+</body>
+</html>
